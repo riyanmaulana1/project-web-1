@@ -1,0 +1,118 @@
+/* Menggunakan font Quicksand seperti di web pribadi Anda */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+* {
+    box-sizing: border-box; /* */
+}
+
+body {
+    font-family: 'Quicksand', sans-serif; /* */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f4f4f4; /* Warna latar belakang lembut agar card terlihat menyala */
+}
+
+/* Header & Navigasi */
+header {
+    background-color: #00c8eb; /* Warna jumbotron Anda */
+    color: white;
+    text-align: center;
+}
+
+header h1 {
+    padding: 20px 0 10px 0;
+    color: white; /* */
+}
+
+nav {
+    background-color: #00a2c6; /* Warna nav Anda */
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style-type: none; /* */
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    font-weight: bold; /* */
+}
+
+/* Layout Utama */
+main {
+    display: flex;
+    padding: 20px;
+    gap: 1.5rem; /* */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#content {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Gaya Card (Efek Bayangan) */
+article, aside .profile-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2); /* Efek card Anda */
+}
+
+h2, h3 {
+    color: #00a2c6; /* Warna heading Anda */
+    margin-bottom: 15px;
+}
+
+/* Gambar */
+img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Aside */
+aside {
+    flex: 1;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    color: white;
+    background-color: #00a2c6; /* */
+    text-align: center;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+/* Responsif (Layar Kecil) */
+@media screen and (max-width: 768px) {
+    main {
+        flex-direction: column; /* */
+    }
+    
+    nav ul {
+        gap: 1rem;
+    }
+}
